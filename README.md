@@ -10,4 +10,3 @@ Here are some ideas to get you started:
 - 👯 I’m looking to collaborate on data analysis project
 - 💬 Ask me about sql and visualization
 - 📫 How to reach me: alkama092@gmail.com
--->
